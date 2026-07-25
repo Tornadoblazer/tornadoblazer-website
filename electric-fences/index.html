@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volt Line | Electric Fences</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <canvas id="spark-canvas"></canvas>
+
+  <header class="site-header">
+    <div class="logo">
+      <span class="bolt">⚡</span> VOLT LINE
+    </div>
+    <nav>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#types">Types</a>
+      <a href="#safety">Safety</a>
+      <a href="#simulator">Simulator</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="fence-row" aria-hidden="true">
+      <div class="post"></div>
+      <div class="wire"></div>
+      <div class="post"></div>
+      <div class="wire"></div>
+      <div class="post"></div>
+      <div class="wire"></div>
+      <div class="post"></div>
+    </div>
+    <h1>KEEP OUT.<br /><span class="glow">STAY CHARGED.</span></h1>
+    <p class="tagline">Modern electric fencing for farms, wildlife control, and high-security perimeters.</p>
+    <a href="#how-it-works" class="cta">Feel the Charge ↓</a>
+  </section>
+
+  <main>
+
+    <section id="how-it-works" class="section">
+      <h2>How It Works</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">🔋</div>
+          <h3>1. Energizer</h3>
+          <p>A charger converts battery, solar, or mains power into short, high-voltage pulses — usually one pulse per second.</p>
+        </div>
+        <div class="card">
+          <div class="icon">➰</div>
+          <h3>2. Wire Loop</h3>
+          <p>Pulses travel along bare wire strung on insulated posts, forming a circuit that stretches around the perimeter.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🌍</div>
+          <h3>3. Ground Return</h3>
+          <p>Touch the wire while grounded, and the circuit completes through you and back into the earth — delivering a brief, sharp shock.</p>
+        </div>
+        <div class="card">
+          <div class="icon">🧠</div>
+          <h3>4. Deterrence</h3>
+          <p>The shock is startling, not damaging. Animals and intruders learn fast to respect the line without repeated contact.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="types" class="section alt">
+      <h2>Types of Electric Fences</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>🐄 Agricultural</h3>
+          <p>Single or multi-strand wire for containing livestock — cattle, horses, sheep, and goats. Low cost, easy to move.</p>
+        </div>
+        <div class="card">
+          <h3>🦌 Wildlife Control</h3>
+          <p>Taller, multi-wire designs keep deer, boar, and predators out of crops, gardens, and chicken coops.</p>
+        </div>
+        <div class="card">
+          <h3>🏠 Perimeter Security</h3>
+          <p>Tensioned high-tensile wire on top of walls or fences, paired with alarms for residential and commercial sites.</p>
+        </div>
+        <div class="card">
+          <h3>🏭 High-Security / Industrial</h3>
+          <p>Dense wire grids around substations, data centers, and correctional facilities, often monitored 24/7.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="section safety">
+      <h2>⚠ Safety First</h2>
+      <div class="safety-grid">
+        <div class="safety-item">
+          <h3>Signage Required</h3>
+          <p>Most regions legally require warning signs at regular intervals along any electrified fence.</p>
+        </div>
+        <div class="safety-item">
+          <h3>Not for Pain, for Deterrence</h3>
+          <p>Properly installed energizers deliver a brief pulse, not continuous current — designed to startle, never to injure.</p>
+        </div>
+        <div class="safety-item">
+          <h3>Keep Kids & Pets Briefed</h3>
+          <p>Teach children and visitors what the fence is and why it's off-limits to touch.</p>
+        </div>
+        <div class="safety-item">
+          <h3>Professional Install for High-Voltage Systems</h3>
+          <p>Security-grade and mains-powered systems should be installed and certified by licensed professionals.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulator" class="section">
+      <h2>Energizer Simulator</h2>
+      <p class="sim-note">Slide to see how joule output relates to typical use case. (Just a fun visual — not a substitute for a real spec sheet!)</p>
+      <div class="simulator">
+        <input type="range" id="joule-slider" min="1" max="10" value="3" />
+        <div class="sim-display">
+          <div class="sim-bolt" id="sim-bolt">⚡</div>
+          <div class="sim-text">
+            <div class="sim-value"><span id="joule-value">3</span> Joules</div>
+            <div class="sim-label" id="joule-label">Small garden / pet containment</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section alt faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-toggle">Does an electric fence hurt animals? <span>+</span></button>
+          <div class="accordion-content"><p>No — a properly rated energizer delivers a short, low-energy pulse meant to startle and condition avoidance, not cause injury.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-toggle">Can it run without mains power? <span>+</span></button>
+          <div class="accordion-content"><p>Yes. Battery and solar-powered energizers are common for remote pastures, fields, and mobile paddocks.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-toggle">How far can the fence run? <span>+</span></button>
+          <div class="accordion-content"><p>Depends on the energizer's joule rating, wire gauge, and ground conditions — ranges from a few hundred feet to dozens of miles.</p></div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-toggle">Is it legal to install one at home? <span>+</span></button>
+          <div class="accordion-content"><p>In many places, yes, with restrictions on voltage, signage, and placement — always check local regulations first.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>⚡ Volt Line — a fictional demo site built for fun. Always follow local regulations and manufacturer instructions for real installations.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
